@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: nacos-ai-demo
+  profiles:
+    active: dev
+  # 数据源配置暂时不写，只通过 Nacos 配置
+
+# Nacos 日志配置
+logging:
+  level:
+    root: INFO
+    cn.iocoder: DEBUG
