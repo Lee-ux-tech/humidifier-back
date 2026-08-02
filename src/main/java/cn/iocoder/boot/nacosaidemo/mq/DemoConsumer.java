@@ -1,18 +1,14 @@
 package cn.iocoder.boot.nacosaidemo.mq;
 
-import org.apache.rocketmq.spring.annotation.RocketMQMessageListener;
-import org.apache.rocketmq.spring.core.RocketMQListener;
 import org.springframework.stereotype.Component;
 
+/**
+ * Demo消息消费者（暂时禁用，RocketMQ 2.2.3 不兼容 Spring Boot 3）
+ */
 @Component
-@RocketMQMessageListener(
-    topic = "demo-topic",
-    consumerGroup = "demo-consumer-group"
-)
-public class DemoConsumer implements RocketMQListener<String> {
+public class DemoConsumer {
 
-    @Override
     public void onMessage(String message) {
-        System.out.println("收到消息: " + message);
+        System.out.println("RocketMQ 暂时禁用，收到消息模拟: " + message);
     }
 }

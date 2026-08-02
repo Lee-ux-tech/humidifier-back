@@ -21,7 +21,7 @@ public class RocketMQController {
     }
 
     @GetMapping("/send-with-tag")
-    public String sendMessageWithTag(@RequestParam String message, 
+    public String sendMessageWithTag(@RequestParam String message,
                                       @RequestParam(defaultValue = "tag1") String tag) {
         demoProducer.sendMessageWithTag(message, tag);
         return "带标签消息发送成功: " + message + ", tag: " + tag;
